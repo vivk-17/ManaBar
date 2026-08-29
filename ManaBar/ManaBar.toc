@@ -1,0 +1,9 @@
+## Interface: 11200
+## Title: ManaBar
+## Notes: Mana while shapeshifted: the client hides it in bear and cat form, so the addon keeps count itself and shows a bar.
+## Notes-ruRU: Мана в облике: клиент прячет её в медведе и кошке, поэтому аддон считает её сам и показывает баром.
+## Author: Vivk
+## Version: 0.1.0
+## SavedVariablesPerCharacter: ManaBarDB
+
+ManaBar.lua
